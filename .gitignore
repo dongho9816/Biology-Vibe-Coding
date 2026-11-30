@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Reproducibility test folders
+biology_retest/
+organ_age_retest/
+
+# Backup files
+analysis_before_validation.py
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*

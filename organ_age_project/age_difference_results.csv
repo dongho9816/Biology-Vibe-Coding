@@ -1,0 +1,4 @@
+person_id,chronological_age,brain_age,heart_age,liver_age,brain_age_difference,heart_age_difference,liver_age_difference
+A,40,35,43,39,-5,3,-1
+B,40,46,48,44,6,8,4
+C,40,38,36,42,-2,-4,2

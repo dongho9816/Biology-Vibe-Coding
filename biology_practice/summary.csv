@@ -1,0 +1,5 @@
+record_no,sequence_id,dna_length_nt,status,peptide,aa_length
+1,seq_ref,24,ok,MEFPAWK,7
+2,seq_a,24,ok,MEFPAWK,7
+3,seq_b,24,ok,MEYPAWK,7
+4,seq_c,24,ok,MEFPA,5
