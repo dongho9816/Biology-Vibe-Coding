@@ -29,3 +29,6 @@ Thumbs.db
 
 # OrganAge official example input data
 organage_analysis/example_data/
+
+# Local backup
+organage_analysis/run_organage_backup.py

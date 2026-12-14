@@ -1,5 +1,6 @@
 import pandas as pd
 from organage import OrganAge
+from validation_tools import validate_input
 
 # 1. 데이터 불러오기
 md_hot = pd.read_csv("example_data/md_hot.csv")
@@ -13,11 +14,7 @@ df_prot = df_prot.set_index("ID")
 print("Metadata shape:", md_hot.shape)
 print("Protein data shape:", df_prot.shape)
 
-assert md_hot.index.is_unique
-assert df_prot.index.is_unique
-assert md_hot.index.equals(df_prot.index)
-assert {"Age", "Sex_F"}.issubset(md_hot.columns)
-assert (df_prot > 0).all().all()
+validate_input(md_hot, df_prot)
 
 print("Input validation: PASS")
 
