@@ -14,6 +14,7 @@ venv/
 # Reproducibility test folders
 biology_retest/
 organ_age_retest/
+organage_retest/
 
 # Backup files
 analysis_before_validation.py
@@ -25,3 +26,6 @@ Thumbs.db
 # Secrets
 .env
 .env.*
+
+# OrganAge official example input data
+organage_analysis/example_data/
